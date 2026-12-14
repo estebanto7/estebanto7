@@ -32,9 +32,6 @@ Credit risk modeling through feature engineering, information-theoretic feature 
 
 Multivariate statistical analysis and clustering applied to marine insurance claims and risk segmentation.
 
-### Actuarial Pension Modeling
-
-Long-term actuarial projections, demographic modeling and pension liability valuation.
 
 ## Technical Skills
 
