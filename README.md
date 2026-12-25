@@ -8,20 +8,6 @@ I'm particularly interested in stochastic processes, stochastic calculus, statis
 
 I believe curiosity is one of the most valuable tools for learning, and I'm always looking for opportunities to challenge my understanding, expand my knowledge and develop new skills.
 
-## Areas of Interest
-
-- Applied Mathematics
-- Probability Theory
-- Stochastic Processes
-- Stochastic Calculus
-- Statistical Inference
-- Multivariate Statistical Analysis
-- Machine Learning and Statistical Learning
-- Quantitative Finance
-- Actuarial Science and Risk Modeling
-- Mathematical Optimization
-- Data Science
-
 ## Selected Projects
 
 ### [Credit Card Default Prediction](https://github.com/estebanto7/Credit-Card-Default-ML)
@@ -36,9 +22,6 @@ Multivariate statistical analysis and clustering applied to marine insurance cla
 ## Technical Skills
 
 - **Programming:** Python, R
-- **Scientific Computing:** NumPy, Pandas, SciPy
-- **Machine Learning:** Scikit-learn, XGBoost
-- **Data Visualization:** Plotly
 - **Tools:** Jupyter Notebook, Git, GitHub, LaTeX, Excel
 
 ## Currently Exploring
